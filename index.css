@@ -1,0 +1,262 @@
+/* -------- Base Styles -------- */
+:root {
+  --primary: #f9a8d4; /* Soft coral */
+  --secondary: #fde68a; /* Warm sand */
+  --accent: #a7f3d0; /* Sage green */
+  --background: #fffbf5; /* Cream white */
+  --text: #1f2937; /* Deep charcoal */
+  --heading-font: "Poppins", sans-serif;
+  --body-font: "Nunito", sans-serif;
+}
+
+* {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+body {
+  font-family: var(--body-font);
+  background-color: var(--background);
+  color: var(--text);
+  line-height: 1.6;
+  scroll-behavior: smooth;
+}
+
+/* -------- Header / Navbar -------- */
+header {
+  background-color: var(--background);
+  position: sticky;
+  top: 0;
+  z-index: 1000;
+  box-shadow: 0 2px 10px rgba(0, 0, 0, 0.05);
+}
+
+nav {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  max-width: 1100px;
+  margin: 0 auto;
+  padding: 1rem 2rem;
+}
+
+nav h1 {
+  font-family: var(--heading-font);
+  font-weight: 700;
+  color: var(--primary);
+  font-size: 1.5rem;
+}
+
+nav ul {
+  display: flex;
+  list-style: none;
+  gap: 1.5rem;
+}
+
+nav a {
+  text-decoration: none;
+  color: var(--text);
+  font-weight: 600;
+  transition: color 0.3s ease;
+}
+
+nav a:hover {
+  color: var(--primary);
+}
+
+/* -------- Hero Section -------- */
+.hero {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  max-width: 1100px;
+  margin: 3rem auto;
+  padding: 2rem;
+  flex-wrap: wrap;
+}
+
+.hero-text {
+  flex: 1;
+  min-width: 300px;
+}
+
+.hero-text h2 {
+  font-family: var(--heading-font);
+  font-size: 2.5rem;
+  color: var(--text);
+  margin-bottom: 1rem;
+}
+
+.hero-text p {
+  font-size: 1.1rem;
+  margin-bottom: 1.5rem;
+}
+
+.btn-primary {
+  background-color: var(--primary);
+  color: white;
+  padding: 0.8em 1.8em;
+  border-radius: 30px;
+  text-decoration: none;
+  font-weight: 600;
+  transition: all 0.3s ease;
+  display: inline-block;
+}
+
+.btn-primary:hover {
+  background-color: var(--accent);
+  color: var(--text);
+  transform: scale(1.05);
+}
+
+.hero-image img {
+  width: 100%;
+  max-width: 450px;
+  border-radius: 20px;
+}
+
+/* -------- Features Section -------- */
+.features {
+  text-align: center;
+  padding: 3rem 2rem;
+  background-color: var(--secondary);
+}
+
+.features h3 {
+  font-family: var(--heading-font);
+  font-size: 2rem;
+  margin-bottom: 2rem;
+  color: var(--text);
+}
+
+.feature-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+  gap: 2rem;
+  max-width: 1000px;
+  margin: 0 auto;
+}
+
+.card {
+  background-color: var(--background);
+  padding: 2rem 1rem;
+  border-radius: 15px;
+  box-shadow: 0 4px 10px rgba(0, 0, 0, 0.05);
+  transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+.card:hover {
+  transform: translateY(-5px);
+  box-shadow: 0 8px 15px rgba(0, 0, 0, 0.1);
+}
+
+.card h4 {
+  font-family: var(--heading-font);
+  margin-top: 1rem;
+  margin-bottom: 0.5rem;
+}
+
+/* -------- Gallery Section -------- */
+.gallery {
+  text-align: center;
+  padding: 3rem 2rem;
+}
+
+.gallery h3 {
+  font-family: var(--heading-font);
+  font-size: 2rem;
+  margin-bottom: 2rem;
+}
+
+.pet-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+  gap: 1.5rem;
+  max-width: 1000px;
+  margin: 0 auto;
+}
+
+.pet-card {
+  border-radius: 15px;
+  overflow: hidden;
+  transition: transform 0.3s ease;
+}
+
+.pet-card img {
+  width: 100%;
+  height: 250px;
+  object-fit: cover;
+  display: block;
+}
+
+.pet-card:hover {
+  transform: scale(1.05);
+}
+
+/* -------- CTA Section -------- */
+.cta {
+  background-color: var(--accent);
+  text-align: center;
+  padding: 3rem 2rem;
+  border-radius: 20px;
+  margin: 3rem 1rem;
+  max-width: 1100px;
+  margin-left: auto;
+  margin-right: auto;
+}
+
+.cta h2 {
+  font-family: var(--heading-font);
+  font-size: 2rem;
+  color: var(--text);
+  margin-bottom: 1.5rem;
+}
+
+/* -------- Footer -------- */
+footer {
+  text-align: center;
+  padding: 1.5rem;
+  font-size: 0.9rem;
+  background-color: var(--background);
+  border-top: 1px solid rgba(0, 0, 0, 0.05);
+  color: var(--text);
+}
+
+/* -------- Responsive Styles -------- */
+@media (max-width: 900px) {
+  .hero {
+    flex-direction: column;
+    text-align: center;
+  }
+
+  .hero-image img {
+    margin-top: 2rem;
+  }
+
+  nav ul {
+    gap: 1rem;
+  }
+}
+
+@media (max-width: 600px) {
+  nav {
+    flex-direction: column;
+  }
+
+  nav ul {
+    flex-direction: column;
+    align-items: center;
+    margin-top: 1rem;
+  }
+
+  .hero-text h2 {
+    font-size: 2rem;
+  }
+
+  .features,
+  .gallery,
+  .cta {
+    padding: 2rem 1rem;
+  }
+}
